@@ -5,7 +5,7 @@
  * Plugin URI:  https://wordpress.org/plugins/wp-user-preferences/
  * Description: Prefer user settings over site & network settings
  * Author:      John James Jacoby
- * Version:     0.1.0
+ * Version:     0.2.0
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author URI:  https://profiles.wordpress.org/johnjamesjacoby/
