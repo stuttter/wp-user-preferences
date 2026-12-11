@@ -1,6 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/stuttter/.github/main/schema/plugin-standard.schema.json",
   "slug": "wp-user-preferences",
+  "wordpress_org_slug": "user-preferences",
   "main_file": "wp-user-preferences.php",
   "risk": "standard",
   "minimum_php": "7.4",
