@@ -1,4 +1,4 @@
-=== WP User Preferences ===
+=== User Preferences ===
 Contributors: johnjamesjacoby, stuttter
 Tags: multisite, users, preferences
 Requires at least: 6.4
@@ -15,7 +15,7 @@ Prefer personal user settings over site and network settings.
 
 Prefer user settings over site & network settings
 
-WP User Preferences allows users to override certain site & network configurations to suit their own personal needs. Languages, time-zones, date & time formats, currency formats, and email notifications are a few examples of user preferences.
+User Preferences allows users to override certain site & network configurations to suit their own personal needs. Languages, time-zones, date & time formats, currency formats, and email notifications are a few examples of user preferences.
 
 = Also checkout =
 

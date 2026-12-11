@@ -1,8 +1,8 @@
 <?php
 
 /**
- * Plugin Name: WP User Preferences
- * Plugin URI:  https://wordpress.org/plugins/wp-user-preferences/
+ * Plugin Name: User Preferences
+ * Plugin URI:  https://wordpress.org/plugins/user-preferences/
  * Description: Prefer user settings over site & network settings
  * Author:      John James Jacoby
  * Version:     0.2.0
