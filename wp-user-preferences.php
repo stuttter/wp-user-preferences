@@ -10,7 +10,7 @@
  * Requires PHP: 7.4
  * Author URI:  https://profiles.wordpress.org/johnjamesjacoby/
  * License:     GPL v2 or later
- * Text Domain: wp-user-preferences
+ * Text Domain: user-preferences
  */
 
 // Exit if accessed directly
