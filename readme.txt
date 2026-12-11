@@ -1,10 +1,10 @@
-=== WP User Preferences ===
+=== User Preferences ===
 Contributors: johnjamesjacoby, stuttter
 Tags: multisite, users, preferences
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9Q4F4EL5YJ62J
@@ -15,7 +15,7 @@ Prefer personal user settings over site and network settings.
 
 Prefer user settings over site & network settings
 
-WP User Preferences allows users to override certain site & network configurations to suit their own personal needs. Languages, time-zones, date & time formats, currency formats, and email notifications are a few examples of user preferences.
+User Preferences allows users to override certain site & network configurations to suit their own personal needs. Languages, time-zones, date & time formats, currency formats, and email notifications are a few examples of user preferences.
 
 = Also checkout =
 
@@ -62,12 +62,12 @@ https://github.com/stuttter/wp-user-preferences/
 
 == Changelog ==
 
-= Unreleased =
+= 0.2.0 =
 * Correct site and network fallback when user metadata does not exist.
 * Preserve intentionally stored empty user preferences.
 * Replace the deprecated user metadata call with current WordPress APIs.
 * Require PHP 7.4 and WordPress 6.4 or newer.
-* Declare compatibility with WordPress 7.1.
+* Declare compatibility with WordPress 7.2.
 * Add automated regression tests and contributor tooling.
 
 = 0.1.0 =
